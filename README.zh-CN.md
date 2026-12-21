@@ -4,7 +4,7 @@
 
 [![CI](https://github.com/KanadeK/dustroute/actions/workflows/ci.yml/badge.svg)](https://github.com/KanadeK/dustroute/actions/workflows/ci.yml)
 [![Pages](https://github.com/KanadeK/dustroute/actions/workflows/pages.yml/badge.svg)](https://github.com/KanadeK/dustroute/actions/workflows/pages.yml)
-[![License: MIT](https://img.shields.io/badge/license-MIT-0a716d.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 
 **面向“每次只开一个闸门”的木工集尘系统：把真实风机曲线与管路损失曲线透明地求交。**
 
